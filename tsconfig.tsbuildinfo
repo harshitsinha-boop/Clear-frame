@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/agent.ts","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/BreakingMeter.tsx","./src/components/ContactSheet.tsx","./src/components/Desk.tsx","./src/components/Hero.tsx","./src/components/RejectedWall.tsx","./src/components/RightsYieldBar.tsx","./src/components/Route.tsx"],"version":"5.9.3"}

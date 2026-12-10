@@ -1,0 +1,2 @@
+[functions.fetchSource]
+verify_jwt = true
